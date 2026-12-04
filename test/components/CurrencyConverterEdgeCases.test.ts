@@ -104,7 +104,7 @@ describe('CurrencyConverter.vue edge cases', () => {
     ).toContain('text-[#2F00FF]');
   });
 
-  it('should clear the shown result when swapping after an operation', async () => {
+  it('should recalculate the shown result when swapping after an operation', async () => {
     render(CurrencyConverter);
     const input = (await screen.findByRole('textbox')) as HTMLInputElement;
     await fireEvent.update(input, '100');
@@ -114,5 +114,6 @@ describe('CurrencyConverter.vue edge cases', () => {
     await fireEvent.click(document.querySelector('.rotate-custom') as Element);
 
     expect(screen.queryByText('S/ 380.00')).toBeNull();
+    expect(await screen.findByText('$ 1.00')).toBeTruthy();
   });
 });
