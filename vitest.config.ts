@@ -18,7 +18,7 @@ export default defineConfig({
     setupFiles: fileURLToPath(new URL('./test/setup.ts', import.meta.url)),
     coverage: {
       provider: 'v8',
-      reporter: ['text', 'json', 'html', 'lcov', 'clover'],
+      reporter: ['text', 'json', 'json-summary', 'html', 'lcov', 'clover'],
       reportsDirectory: './coverage',
       exclude: [
         'src/main.ts',
