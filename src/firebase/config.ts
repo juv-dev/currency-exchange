@@ -1,5 +1,5 @@
 import { initializeApp } from 'firebase/app';
-import { doc, onSnapshot, initializeFirestore } from 'firebase/firestore';
+import { initializeFirestore } from 'firebase/firestore';
 
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
@@ -16,6 +16,4 @@ const db = initializeFirestore(app, {
   experimentalForceLongPolling: true
 });
 
-const ratesDocRef = doc(db, import.meta.env.VITE_FIREBASE_COLLETCTION, import.meta.env.VITE_FIREBASE_DOC);
-
-export { db, ratesDocRef, onSnapshot };
+export { db };

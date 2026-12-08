@@ -50,9 +50,7 @@ export const useExchangeStore = defineStore('exchange', () => {
   }
 
   function $reset() {
-    if (unsubscribe) {
-      unsubscribe();
-    }
+    unsubscribe();
   }
 
   onUnmounted(() => {
