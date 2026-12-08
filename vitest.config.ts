@@ -13,9 +13,9 @@ export default defineConfig({
   test: {
     globals: true,
     environment: 'jsdom',
-    include: ['./test/**/*.{test,spec}.ts'],
+    include: ['test/unit/**/*.{test,spec}.ts'],
     exclude: [...configDefaults.exclude, ...excludeFolders],
-    setupFiles: fileURLToPath(new URL('./test/setup.ts', import.meta.url)),
+    setupFiles: fileURLToPath(new URL('./test/unit/setup.ts', import.meta.url)),
     coverage: {
       provider: 'v8',
       reporter: ['text', 'json', 'json-summary', 'html', 'lcov', 'clover'],
@@ -27,10 +27,10 @@ export default defineConfig({
       ],
       include: ['src/**/*.{js,ts,vue}'],
       thresholds: {
-        lines: 80,
-        functions: 80,
-        branches: 80,
-        statements: 80,
+        lines: 90,
+        functions: 90,
+        branches: 90,
+        statements: 90,
       },
     },
   },
