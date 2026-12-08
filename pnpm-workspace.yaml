@@ -26,7 +26,7 @@ overrides:
   "source-map-js@^1": "1.2.2"
   "tar@^7": "8.0.2"
   "vite@^7": "7.3.7"
-  "websocket-driver@~0.7": "0.8.2"
+  "websocket-driver@~0.7": "0.8.3"
 
 minimumReleaseAge: 4320
 minimumReleaseAgeExclude:
