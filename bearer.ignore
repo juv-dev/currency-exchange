@@ -1,0 +1,8 @@
+{
+  "790be5e41c66095fe247a1c344400e5e_0": {
+    "author": "juv-dev",
+    "comment": "Dummy placeholder Firebase value injected only into the local e2e preview server; not a real credential",
+    "false_positive": true,
+    "ignored_at": "2026-12-08T00:00:00.000Z"
+  }
+}
